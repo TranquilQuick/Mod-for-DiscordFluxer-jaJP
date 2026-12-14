@@ -12,5 +12,5 @@ Issueやプルリクエストを歓迎します。Issues and pull requests are w
 
 ## URLフィルタリング
 uBO形式のTXTを推奨しています。例として以下などが挙げられますが独自のものを使用しても動作に問題はありません。(当リポジトリとの関係は無いです。)
-[malware-filter/malware-filter](https://gitlab.com/malware-filter/malware-filter)
-[malware-filter/phishing-filter](https://gitlab.com/malware-filter/phishing-filter)
+- [malware-filter/malware-filter](https://gitlab.com/malware-filter/malware-filter)
+- [malware-filter/phishing-filter](https://gitlab.com/malware-filter/phishing-filter)
