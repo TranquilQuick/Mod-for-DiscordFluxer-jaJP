@@ -1,0 +1,5 @@
+discord.py
+fluxer.py
+python-dotenv
+requests
+toml
