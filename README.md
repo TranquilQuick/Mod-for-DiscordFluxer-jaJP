@@ -1,5 +1,4 @@
 # Mod-for-DiscordFluxer-jaJP
-Issueやプルリクエストを歓迎します。Issues and pull requests are welcome.
 
 ## 主な機能
 Fluxer版に完全または部分的に無いものは*をつけています。
